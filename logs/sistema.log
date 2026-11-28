@@ -1,0 +1,249 @@
+2026-11-27 20:11:59,154 - INFO - Software FJ system started successfully.
+2026-11-27 20:11:59,155 - INFO - Client registered: C001
+2026-11-27 20:11:59,155 - INFO - Client added to list: C001
+2026-11-27 20:11:59,171 - ERROR - Client registration failed: Invalid email address.
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+2026-11-27 20:11:59,196 - ERROR - TEST 2 - Register an invalid customer: Could not register client.
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 87, in registrar_cliente_invalido
+    cliente = Cliente(
+        "C002",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 50, in __init__
+    raise ErrorCliente("Could not register client.") from error
+excepciones.ErrorCliente: Could not register client.
+2026-11-27 20:11:59,200 - INFO - Client registered: C003
+2026-11-27 20:11:59,200 - INFO - Client added to list: C003
+2026-11-27 20:11:59,201 - INFO - Service registered: Conference Room
+2026-11-27 20:11:59,201 - INFO - Service registered: Laptop Rental
+2026-11-27 20:11:59,202 - INFO - Service registered: Programming Consulting
+2026-11-27 20:11:59,203 - ERROR - TEST 7 - Create an invalid service: Service rate must be greater than zero.
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 168, in crear_servicio_invalido
+    servicio = ReservaSala(
+        "S004",
+        "Invalid Room",
+        -5000
+    )
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 31, in __init__
+    raise ErrorValidacion("Service rate must be greater than zero.")
+excepciones.ErrorValidacion: Service rate must be greater than zero.
+2026-11-27 20:11:59,205 - INFO - Reservation created: R001
+2026-11-27 20:11:59,205 - INFO - Reservation added: R001
+2026-11-27 20:11:59,205 - INFO - Reservation confirmed: R001
+2026-11-27 20:11:59,205 - INFO - Reservation processed: R001
+2026-11-27 20:11:59,206 - INFO - Reservation created: R002
+2026-11-27 20:11:59,206 - INFO - Reservation added: R002
+2026-11-27 20:11:59,206 - ERROR - TEST 11 - Process an unconfirmed reservation: Only confirmed reservations can be processed.
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 247, in reserva_incorrecta
+    reserva.procesar()
+    ~~~~~~~~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\reservas.py", line 110, in procesar
+    raise ErrorOperacion(
+        "Only confirmed reservations can be processed."
+    )
+excepciones.ErrorOperacion: Only confirmed reservations can be processed.
+2026-11-27 20:11:59,207 - INFO - Reservation cancelled: R002
+2026-11-27 20:11:59,208 - INFO - Service availability changed: Programming Consulting
+2026-11-27 20:11:59,208 - ERROR - TEST 13 - Check unavailable service: Service Programming Consulting is not available.
+Traceback (most recent call last):
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 273, in servicio_no_disponible
+    servicio.validar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 61, in validar_disponibilidad
+    raise ErrorDisponibilidad(
+        f"Service {self.nombre} is not available."
+    )
+excepciones.ErrorDisponibilidad: Service Programming Consulting is not available.
+2026-11-27 20:11:59,212 - INFO - Software FJ system closed.
+2026-11-27 20:15:36,345 - INFO - Software FJ system started successfully.
+2026-11-27 20:15:36,346 - INFO - Client registered: C001
+2026-11-27 20:15:36,346 - INFO - Client added to list: C001
+2026-11-27 20:15:36,346 - ERROR - Client registration failed: Invalid email address.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+2026-11-27 20:15:36,347 - ERROR - TEST 2 - Register an invalid customer: Could not register client.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 87, in registrar_cliente_invalido
+    cliente = Cliente(
+        "C002",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 50, in __init__
+    raise ErrorCliente("Could not register client.") from error
+excepciones.ErrorCliente: Could not register client.
+2026-11-27 20:15:36,349 - INFO - Client registered: C003
+2026-11-27 20:15:36,349 - INFO - Client added to list: C003
+2026-11-27 20:15:36,349 - INFO - Service registered: Conference Room
+2026-11-27 20:15:36,350 - INFO - Service registered: Laptop Rental
+2026-11-27 20:15:36,350 - INFO - Service registered: Programming Consulting
+2026-11-27 20:15:36,351 - ERROR - TEST 7 - Create an invalid service: Service rate must be greater than zero.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 168, in crear_servicio_invalido
+    servicio = ReservaSala(
+        "S004",
+        "Invalid Room",
+        -5000
+    )
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 31, in __init__
+    raise ErrorValidacion("Service rate must be greater than zero.")
+excepciones.ErrorValidacion: Service rate must be greater than zero.
+2026-11-27 20:15:36,352 - INFO - Reservation created: R001
+2026-11-27 20:15:36,353 - INFO - Reservation added: R001
+2026-11-27 20:15:36,353 - INFO - Reservation confirmed: R001
+2026-11-27 20:15:36,354 - INFO - Reservation processed: R001
+2026-11-27 20:15:36,354 - INFO - Reservation created: R002
+2026-11-27 20:15:36,355 - INFO - Reservation added: R002
+2026-11-27 20:15:36,355 - ERROR - TEST 11 - Process an unconfirmed reservation: Only confirmed reservations can be processed.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 247, in reserva_incorrecta
+    reserva.procesar()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\reservas.py", line 110, in procesar
+    raise ErrorOperacion(
+        "Only confirmed reservations can be processed."
+    )
+excepciones.ErrorOperacion: Only confirmed reservations can be processed.
+2026-11-27 20:15:36,357 - INFO - Reservation cancelled: R002
+2026-11-27 20:15:36,358 - INFO - Service availability changed: Programming Consulting
+2026-11-27 20:15:36,358 - ERROR - TEST 13 - Check unavailable service: Service Programming Consulting is not available.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 273, in servicio_no_disponible
+    servicio.validar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 61, in validar_disponibilidad
+    raise ErrorDisponibilidad(
+        f"Service {self.nombre} is not available."
+    )
+excepciones.ErrorDisponibilidad: Service Programming Consulting is not available.
+2026-11-27 20:15:36,361 - INFO - Software FJ system closed.
+2026-11-27 20:23:00,287 - INFO - Software FJ system started successfully.
+2026-11-27 20:23:00,288 - INFO - Client registered: C001
+2026-11-27 20:23:00,288 - INFO - Client added to list: C001
+2026-11-27 20:23:00,288 - ERROR - Client registration failed: Invalid email address.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+2026-11-27 20:23:00,289 - ERROR - TEST 2 - Register an invalid customer: Could not register client.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 33, in __init__
+    raise ErrorValidacion("Invalid email address.")
+excepciones.ErrorValidacion: Invalid email address.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 87, in registrar_cliente_invalido
+    cliente = Cliente(
+        "C002",
+    ...<2 lines>...
+        "3001234567"
+    )
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\clientes.py", line 50, in __init__
+    raise ErrorCliente("Could not register client.") from error
+excepciones.ErrorCliente: Could not register client.
+2026-11-27 20:23:00,291 - INFO - Client registered: C003
+2026-11-27 20:23:00,291 - INFO - Client added to list: C003
+2026-11-27 20:23:00,291 - INFO - Service registered: Conference Room
+2026-11-27 20:23:00,292 - INFO - Service registered: Laptop Rental
+2026-11-27 20:23:00,293 - INFO - Service registered: Programming Consulting
+2026-11-27 20:23:00,293 - ERROR - TEST 7 - Create an invalid service: Service rate must be greater than zero.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 168, in crear_servicio_invalido
+    servicio = ReservaSala(
+        "S004",
+        "Invalid Room",
+        -5000
+    )
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 31, in __init__
+    raise ErrorValidacion("Service rate must be greater than zero.")
+excepciones.ErrorValidacion: Service rate must be greater than zero.
+2026-11-27 20:23:00,295 - INFO - Reservation created: R001
+2026-11-27 20:23:00,295 - INFO - Reservation added: R001
+2026-11-27 20:23:00,296 - INFO - Reservation confirmed: R001
+2026-11-27 20:23:00,296 - INFO - Reservation processed: R001
+2026-11-27 20:23:00,296 - INFO - Reservation created: R002
+2026-11-27 20:23:00,297 - INFO - Reservation added: R002
+2026-11-27 20:23:00,297 - ERROR - TEST 11 - Process an unconfirmed reservation: Only confirmed reservations can be processed.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 247, in reserva_incorrecta
+    reserva.procesar()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\reservas.py", line 110, in procesar
+    raise ErrorOperacion(
+        "Only confirmed reservations can be processed."
+    )
+excepciones.ErrorOperacion: Only confirmed reservations can be processed.
+2026-11-27 20:23:00,298 - INFO - Reservation cancelled: R002
+2026-11-27 20:23:00,299 - INFO - Service availability changed: Programming Consulting
+2026-11-27 20:23:00,299 - ERROR - TEST 13 - Check unavailable service: Service Programming Consulting is not available.
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 35, in ejecutar_prueba
+    operacion()
+    ~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\main.py", line 273, in servicio_no_disponible
+    servicio.validar_disponibilidad()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Lenovo\Desktop\PROGRAMACION\Trabajo 4\SOFWARE_FJ\servicios.py", line 61, in validar_disponibilidad
+    raise ErrorDisponibilidad(
+        f"Service {self.nombre} is not available."
+    )
+excepciones.ErrorDisponibilidad: Service Programming Consulting is not available.
+2026-11-27 20:23:00,303 - INFO - Software FJ system closed.
